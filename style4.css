@@ -1,0 +1,33 @@
+/* FadilaAuliaIrsanti_202432045*/
+body { 
+    background: linear-gradient(135deg, #202d3a ); 
+}
+
+.nav-link:hover { 
+    color: #f1c40f !important;
+}
+
+nav a{
+    color: rgba(255, 255, 255, 0.5);
+    text-decoration: none;
+    margin: 0 10px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+nav a.active{
+    color: white;
+    font-weight: bold;
+}
+
+nav a:hover{
+    color: white;
+}
+
+.card{
+    border-radius: 10px;
+}
+
+.active{
+    font-weight: bold;
+}

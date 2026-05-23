@@ -1,0 +1,76 @@
+/* FadilaAuliaIrsanti_202432045*/
+body { 
+    background-color: #f0f2f5; font-family: 'Verdana'; 
+}
+
+nav a.active { 
+    color: white; 
+    font-weight: bold; 
+    text-decoration: underline; 
+}
+
+main { 
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+ }
+
+.reg-form { 
+    background: white; 
+    padding: 25px; 
+    border-radius: 10px; 
+    width: 100%; 
+    max-width: 600px; 
+    border-top: 5px solid #4E73B8; 
+}
+
+fieldset { 
+    border: none; 
+}
+
+legend { 
+    font-size: 1.5em; 
+    color: #4E73B8; 
+    margin-bottom: 20px; 
+}
+
+.form-group { 
+    margin-bottom: 15px; 
+}
+
+input[type="text"], 
+
+select { 
+    width: 100%; 
+    padding: 10px; 
+    margin-top: 5px; 
+    border: 1px solid #ccc; 
+    border-radius: 4px; 
+}
+
+button { 
+    background: #4E73B8; 
+    color: white; 
+    border: none; 
+    padding: 12px 20px; 
+    border-radius: 5px; 
+    cursor: pointer; 
+    width: 100%; 
+}
+
+header{
+    background: #4E73B8;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+nav{
+    margin-top: 10px;
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+}

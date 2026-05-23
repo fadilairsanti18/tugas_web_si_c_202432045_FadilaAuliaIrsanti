@@ -1,0 +1,56 @@
+/* FadilaAuliaIrsanti_202432045*/
+body{
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+    margin: 0;
+}
+
+header{
+    background: #539bae;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+nav{
+    margin-top: 10px;
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+    margin: 0;
+    padding: 6px 10px;
+    font-size: 13px;
+    border: 1px solid white;
+    border-radius: 3px;
+}
+
+nav a.active{
+    background: white;
+    color: #6aa5be;
+    border-radius: 3px;
+}
+
+main{
+    width: 80%;
+    margin: 30px auto;
+}
+
+table{
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+}
+
+th{
+    background: #539bae;
+    border: 1px solid #bfcfd6;
+    color: white;
+    padding: 12px;
+}
+
+td{
+    border: 1px solid #ddd;
+    padding: 12px;
+}
